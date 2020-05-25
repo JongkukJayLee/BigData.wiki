@@ -13,5 +13,5 @@ What' Important of Object Storage:
 * Object Storage is in much wider use to today
 * Most databases leverage object-storage systems
 
-
+![objectStorage1](https://github.com/JongkukJayLee/BigData/blob/master/images/od1.jpg)
 
