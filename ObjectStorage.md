@@ -15,3 +15,23 @@ What' Important of Object Storage:
 
 ![objectStorage1](https://github.com/JongkukJayLee/BigData/blob/master/images/od1.jpg)
 
+__Use Case__
+
+* Big Data: uses structural data like text and data or unstructured data such as PDF, Video, and Mulitmedia.
+* Web apps
+* Backup archives
+
+We can store any different type of data into an object based system.
+
+
+
+
+
+
+
+
+ 
+
+
+
+
