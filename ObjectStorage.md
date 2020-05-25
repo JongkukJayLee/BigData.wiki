@@ -7,6 +7,8 @@ https://blog.naver.com/redhattt/221492548236
 Learning Cloud Computing: Cloud Storage
 =======================================
 
+https://www.linkedin.com/learning/learning-cloud-computing-cloud-storage-2/object-storage?u=2169170
+
 What' Important of Object Storage:
 
 * The type of storage you pick really depends on use case
